@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nagabhyru Chiranjeevi | Aspiring Cloud Engineer &amp; Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Nagabhyru Chiranjeevi — Final-year B.Tech Information Technology student specializing in AWS cloud infrastructure, Python, Java, React.js, and automation."
+    />
+    <meta
+      name="keywords"
+      content="Nagabhyru Chiranjeevi, Cloud Engineer, AWS, Python, Java, React.js, Portfolio, Information Technology, AWS Cloud Practitioner"
+    />
+    <meta name="author" content="Nagabhyru Chiranjeevi" />
+    <meta name="theme-color" content="#050816" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nagabhyru Chiranjeevi | Aspiring Cloud Engineer" />
+    <meta
+      property="og:description"
+      content="Final-year B.Tech IT student with hands-on experience in AWS, Linux, Python, Java, Docker, and React.js."
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var root = document.documentElement;
+          if (saved === 'light') {
+            root.classList.remove('dark');
+          } else {
+            root.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased dark:bg-[#050816] dark:text-slate-100 selection:bg-blue-500/30 selection:text-blue-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
